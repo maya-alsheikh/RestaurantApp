@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number":"507488774585",
+    "project_id": "fullstackapp-61617",
+    "storage_bucket":"fullstackapp-61617.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id":  "1:507488774585:android:b29fa782c7a279296b6e68",
+        "android_client_info": {
+          "package_name": "com.example.fullstackapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key":  "AIzaSyA5IGxKmAqq_Sa3uRDz_zlspPoTlLhD24o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
